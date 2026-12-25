@@ -1,6 +1,6 @@
 plugins {
     id("multiloader-platform")
-    id("fabric-loom") version "1.17.21"
+    id("fabric-loom") version "1.19.7"
 }
 
 val target = BuildConf(project)

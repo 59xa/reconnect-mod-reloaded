@@ -1,6 +1,6 @@
 plugins {
     id("multiloader-platform")
-    id("net.neoforged.moddev") version "2.0.148"
+    id("net.neoforged.moddev") version "2.0.151"
 }
 
 val target = BuildConf(project)

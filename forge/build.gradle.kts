@@ -1,6 +1,6 @@
 plugins {
     id("multiloader-platform")
-    id("dev.architectury.loom-no-remap") version "1.17.493"
+    id("dev.architectury.loom-no-remap") version "1.17.495"
 }
 
 val target = BuildConf(project)
