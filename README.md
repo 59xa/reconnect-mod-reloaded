@@ -5,9 +5,9 @@
 [![License](https://img.shields.io/github/license/59xa/reconnect-mod-reloaded?label=&logo=c&style=for-the-badge&color=A8B9CC&labelColor=455A64)](https://github.com/59xa/reconnect-mod-reloaded/blob/master/LICENSE)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/59xa/reconnect-mod-reloaded/build.yml?style=for-the-badge&label=&logo=Gradle&labelColor=388E3C)](https://github.com/59xa/reconnect-mod-reloaded/actions)
 
-[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.1–1.21.11%20|%2026.1–26.3-green?style=for-the-badge&labelColor=388E3C&color=8BC34A)](https://github.com/59xa/reconnect-mod-reloaded)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.20.1–1.21.11%20|%2026.1–26.4.1-green?style=for-the-badge&labelColor=388E3C&color=8BC34A)](https://github.com/59xa/reconnect-mod-reloaded)
 
-A mod that supersedes [HiWord9](https://github.com/HiWord9)'s Reconnect Button mod, supporting Minecraft **`1.20.1–1.21.11`** and **`26.1–26.3`**.
+A mod that supersedes [HiWord9](https://github.com/HiWord9)'s Reconnect Button mod, supporting Minecraft **`1.20.1–1.21.11`** and **`26.1–26.4.1`**.
 - This mod adds a reconnect button on your in-game menu screen while in a Multiplayer world.
 - **NEW**: The disconnected screen includes a **Reconnect Now** button which automatically retries after **3, 10, 30 and 60 seconds**, stopping after four failed attempts. The **∞** button toggles unlimited retries every **3 seconds**. Returning to the server list or cancelling a connection stops retries.
 - You can also reconnect to a server by typing **`/reconnect`** in chat.
@@ -25,6 +25,7 @@ A mod that supersedes [HiWord9](https://github.com/HiWord9)'s Reconnect Button m
 | 1.21.2 | Yes | Yes | No release | 21 |
 | 1.21.3–1.21.11 | Yes | Yes | Yes | 21 |
 | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Yes | Yes | Yes | 25 |
+| 26.4, 26.4.1 | Yes | Yes (beta loader) | Yes | 25 |
 
 Please use the JAR file matching your Minecraft version and loader.
 
@@ -54,12 +55,12 @@ The build uses Stonecutter to build all supported versions from the shared `comm
 To build one version or a selection of versions:
 
 ```bash
-./gradlew -Pbuild_versions=26.3 build
-./gradlew -Pbuild_versions=26.1,26.2,26.3 build
+./gradlew -Pbuild_versions=26.4.1 build
+./gradlew -Pbuild_versions=26.4,26.4.1 build
 ./gradlew -Pbuild_versions=1.20.1 -Pbuild_loaders=fabric build
 ```
 
-On Windows, use `./gradlew.bat` and quote the property argument, for example `./gradlew.bat "-Pbuild_versions=26.3" build`.
+On Windows, use `./gradlew.bat` and quote the property argument, for example `./gradlew.bat "-Pbuild_versions=26.4.1" build`.
 
 Run a development client with `./gradlew -Pbuild_versions=1.20.1 :fabric:1.20.1:runClient`, `./gradlew -Pbuild_versions=1.20.1 :neoforge:1.20.1:runClient` or `./gradlew -Pbuild_versions=1.20.1 :forge:1.20.1:runClient`.
 
@@ -69,7 +70,7 @@ Forge 1.20.3 uses a separate ForgeGradle build script because its original Loom 
 
 The 26.x Forge builds target Java 21 bytecode and Mixin compatibility because Forge ships Mixin 0.8.7. They compile and run with Java 25, as required by Minecraft.
 
-The active IDE version defaults to 26.3. Change it with `./gradlew "Set active project to 26.1"`, then run `./gradlew "Reset active project"` before committing. Targeted builds using `build_versions` leave the active IDE version unchanged.
+The active IDE version defaults to 26.4.1. Change it with `./gradlew "Set active project to 26.1"`, then run `./gradlew "Reset active project"` before committing. Targeted builds using `build_versions` leave the active IDE version unchanged.
 
 ## Credits
 - HiWord9's implementation ([link](https://github.com/HiWord9/Reconnect-Button-HiWord9-fabric-1.19))
